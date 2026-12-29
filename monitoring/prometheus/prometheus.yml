@@ -1,0 +1,28 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+
+  # Prometheus self-monitoring
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  # NotifyFlow Producer
+  - job_name: "notifyflow-producer"
+    metrics_path: "/actuator/prometheus"
+    static_configs:
+      - targets: ["windows-host:8080"]
+
+  # NotifyFlow Consumer
+  - job_name: "notifyflow-consumer"
+    metrics_path: "/actuator/prometheus"
+    static_configs:
+      - targets: ["windows-host:8081"]
+
+  # NotifyFlow User Service
+  - job_name: "notifyflow-user-service"
+    metrics_path: "/actuator/prometheus"
+    static_configs:
+      - targets: ["windows-host:8082"]
