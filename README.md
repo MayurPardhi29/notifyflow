@@ -1,7 +1,3 @@
-
-cd "/mnt/g/New Projects/NotifyFlow-Distributed"
-
-cat > README.md <<'EOF'
 # NotifyFlow 🚀
 
 **A distributed, event-driven notification system built with Java 21, Spring Boot, RabbitMQ and PostgreSQL.**
@@ -282,5 +278,4 @@ Further improvements can include automated alerting, container orchestration, CI
 
 ---
 
-**Built as a hands-on distributed systems engineering project.**
-EOF
+**Built as a hands-on distributed systems engineering project.*
