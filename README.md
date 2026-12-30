@@ -212,10 +212,16 @@ curl http://localhost:8082/actuator/prometheus
 
 Prometheus scrapes the three Spring Boot services through their Actuator Prometheus endpoints.
 
+![Grafana dashboard](docs/grafana-dashboard.png)
+
+Dashboard JSON: `monitoring/grafana/notifyflow-dashboard.json`. Import it in Grafana and connect a Prometheus data source.
+
 The monitoring configuration is located at:
 
 ```text
 monitoring/
+├── grafana/
+│   └── notifyflow-dashboard.json
 └── prometheus/
     └── prometheus.yml
 ```
@@ -278,4 +284,5 @@ Further improvements can include automated alerting, container orchestration, CI
 
 ---
 
-**Built as a hands-on distributed systems engineering project.*
+**Built as a hands-on distributed systems engineering project.**
+
